@@ -42,6 +42,13 @@
     "resources": {
       "media": [
         {
+          "file": "images/menu_icon.png",
+          "menuIcon": true,
+          "name": "IMAGE_MENU_ICON",
+          "targetPlatforms": null,
+          "type": "bitmap"
+        },
+        {
           "file": "fonts/ChakraPetch-SemiBold.ttf",
           "name": "FONT_CHAKRA_56",
           "targetPlatforms": null,
