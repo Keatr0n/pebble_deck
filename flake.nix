@@ -68,6 +68,8 @@
         devShells.default = pebbleEnv {
           packages = with pkgs; [
             gnumake
+            # pebble-tool 5.1+ builds each SDK's venv with uv
+            uv
           ];
 
           shellHook = ''

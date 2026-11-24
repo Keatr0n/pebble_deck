@@ -395,6 +395,17 @@
           "placeholder": "Bearer myApiToken123",
           "type": "text"
         }
+      },
+      {
+        "type": "button",
+        "id": "testApi",
+        "defaultValue": "Test API",
+        "description": "Fetches the endpoint with the values above, so there's no need to save first."
+      },
+      {
+        "type": "text",
+        "id": "testApiResult",
+        "defaultValue": ""
       }
     ]
   },
