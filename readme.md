@@ -26,4 +26,8 @@ A line's tag is the first three letters of the reading, so the temperature shows
 
 With the preview on, the Pebble app also asks before the custom API can reach a new host, because the face only declares the weather API up front.
 
-Plugins are still unstable, so don't `pebble publish` this until Core says apps using them can go on the appstore.
+## Publishing
+
+`./publish.sh "release notes"` builds the committed code, publishes it to the Pebble appstore as a new release with the version in `package.json`, and tags it `v<version>`. The release is live as soon as it uploads, because the store has no review step. Run `pebble login` once first. The script won't run with uncommitted changes, or for a version that's already tagged, and the store won't take a version it already has.
+
+`./publish.sh --screenshots "release notes"` also replaces the store's screenshots with `store/emery_*.png`. `store/screenshots.sh` retakes those in the emulator. The description and icons are edited in the [dashboard](https://appstore-api.repebble.com/dashboard).
