@@ -206,7 +206,8 @@ static void prv_load_settings() {
 // --- HELPER: ASCII PROGRESS BAR ---
 static void make_ascii_bar(int percent, char *buffer, int segments, char fill_char) {
   buffer[0] = '[';
-  int fill = (percent * segments) / 100;
+  // int version of ceil
+  int fill = (percent * segments + 99) / 100;
   if(fill > segments) fill = segments;
   for(int i = 0; i < segments; i++) {
     buffer[i+1] = (i < fill) ? fill_char : '.';
