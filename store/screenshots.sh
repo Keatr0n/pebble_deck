@@ -49,7 +49,7 @@ shot() {  # name bpm then send-app-message arguments, with message key names
 pebble kill >/dev/null 2>&1 || true
 q pebble wipe
 
-# Slots: 1 SYS, 2 PWR, 3 MEM, 4 NAV, 5 BPM, 6 STP, 7 MET, 8 ALT, 10 TZ2, 11 TZ3, 12 LUN
+# Slots: 1 SYS, 2 PWR, 3 MEM, 4 NAV, 5 BPM, 6 STP, 7 MET, 8 ELV, 10 TZ2, 11 TZ3, 12 LUN
 shot emery_1 64 \
   --string "Conditions=12C CLOUDY" Density=high ActiveSlots1=1 ActiveSlots2=2 ActiveSlots3=3 \
     ActiveSlots4=4 ActiveSlots5=5 ActiveSlots6=6 ActiveSlots7=7 ActiveSlots8=10 ActiveSlots9=12 \
